@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BillPack</title>
+  <meta name="description" content="BillPack Privacy Policy. 100% local browser processing for Gmail™ invoice and receipt packaging with zero OAuth and zero email uploads.">
+  <link rel="icon" type="image/png" href="./icon-128.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./icon-128.png" alt="BillPack logo" width="32" height="32">
+        <span>BillPack</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./index.html#features">Features</a>
+        <a href="./index.html#pricing">Pricing</a>
+        <a class="active" href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms &amp; Refunds</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container-narrow">
+      <h1>Privacy Policy</h1>
+      <p class="doc-meta">Effective Date: December 1, 2026 · Contact: <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a></p>
+    </div>
+  </section>
+
+  <main class="doc-body">
+    <div class="container-narrow">
+      <article class="doc-card">
+        <div class="callout-box">
+          <strong>Plain-English Summary:</strong> BillPack processes your Gmail™ searches, emails, attachments, invoice amounts, CSV summaries, and ZIP archives <strong>100% locally inside your browser</strong>. We never receive, view, store, or transmit your email content or files to any developer server.
+        </div>
+
+        <h2>1. Who We Are</h2>
+        <p>
+          BillPack ("we", "our", or "the Extension") is an independent Google Chrome extension designed to help users scan active Gmail™ search results locally and package invoice and receipt attachments into organized ZIP archives.
+        </p>
+
+        <h2>2. Data We Do NOT Collect</h2>
+        <p>BillPack is architected as a zero-OAuth, client-side extension. We do not operate a backend server that receives your mailbox data. Specifically, the Extension does <strong>not</strong> collect, transmit off-device, sell, or share:</p>
+        <ul>
+          <li>Email subjects, bodies, senders, recipients, or message headers</li>
+          <li>Email attachments (PDF, XML, OFD, JPG, PNG, HTML, or EML files)</li>
+          <li>Parsed invoice amounts, currencies, vendor names, or generated ZIP/CSV archives</li>
+          <li>Google account credentials or OAuth tokens (BillPack never requests Google OAuth access)</li>
+          <li>Browsing history, keystrokes, analytics telemetry, or advertising identifiers</li>
+        </ul>
+
+        <h2>3. Local-Only Browser Storage</h2>
+        <p>
+          BillPack uses <code>chrome.storage.local</code> and temporary <code>chrome.storage.session</code> strictly on your device to save your extension settings (such as naming templates, file type filters, and sender blacklist), your monthly Free quota counter, and temporary receipt preview data for printing. BillPack never uses <code>chrome.storage.sync</code> and never syncs your data to remote cloud storage.
+        </p>
+
+        <h2>4. Chrome Permissions &amp; Why They Are Needed</h2>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Local Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>sidePanel</code></td>
+              <td>Displays the BillPack workspace beside your active Gmail™ tab.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Stores user preferences, Free quota counters, and cached Pro license status locally on your device.</td>
+            </tr>
+            <tr>
+              <td><code>alarms</code></td>
+              <td>Schedules periodic background revalidation if you have activated a Pro License Key.</td>
+            </tr>
+            <tr>
+              <td><code>scripting</code></td>
+              <td>Connects BillPack to already-open <code>mail.google.com</code> tabs on install or update so you do not have to manually reload Gmail™.</td>
+            </tr>
+            <tr>
+              <td><code>https://mail.google.com/*</code> &amp; <code>https://mail-attachment.googleusercontent.com/*</code></td>
+              <td>Enables BillPack to trigger your chosen searches and fetch your selected invoice attachments directly inside your browser for local ZIP packaging.</td>
+            </tr>
+            <tr>
+              <td><code>https://api.polar.sh/*</code> (Pro license verification)</td>
+              <td>Used only when a user voluntarily enters and activates a Pro License Key to verify license validity with Polar.sh.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>5. Optional Pro Purchases &amp; License Verification</h2>
+        <p>
+          If you choose to upgrade to BillPack Pro, checkout, billing, tax invoicing, and License Key issuance are handled by <strong>Polar.sh</strong> acting as Merchant of Record. Billing details (such as your payment method, billing address, and purchase email) are collected and processed by Polar.sh in accordance with <a href="https://polar.sh/legal/privacy" target="_blank" rel="noopener noreferrer">Polar's Privacy Policy</a>.
+        </p>
+        <p>
+          When you enter a Pro License Key inside BillPack, the Extension sends only your License Key, our public Polar organization identifier, and a generic browser instance label (e.g., <code>BillPack Chrome Extension</code>) directly to <code>https://api.polar.sh/v1/customer-portal/license-keys/</code> to activate or periodically revalidate your Pro status. No Gmail™ data or personal communications are ever included in these requests.
+        </p>
+
+        <h2>6. Support Communications</h2>
+        <p>
+          If you contact us by email at <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a> for customer support, bug reports, or refund requests, we use your email address and the information you provide solely to resolve your inquiry.
+        </p>
+
+        <h2>7. Data Use Compliance</h2>
+        <p>
+          In accordance with the Chrome Web Store User Data Policy:
+        </p>
+        <ul>
+          <li>We do not sell user data to third parties.</li>
+          <li>We do not use or transfer user data for purposes unrelated to the Extension's single purpose of local invoice and receipt ZIP packaging.</li>
+          <li>We do not use or transfer user data to determine creditworthiness or for lending purposes.</li>
+        </ul>
+
+        <h2>8. Changes &amp; Contact</h2>
+        <p>
+          If we materially update this Privacy Policy, we will post the revised policy on this page and update the Effective Date above. For any privacy questions or data inquiries, please email <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a>.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="./index.html">
+          <img src="./icon-128.png" alt="BillPack logo" width="28" height="28">
+          <span>BillPack</span>
+        </a>
+        <div class="footer-links">
+          <a href="./index.html">Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; Refund Policy</a>
+          <a href="./support.html">Support</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 BillPack. Contact: <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a></div>
+        <div>Gmail™ is a trademark of Google LLC. BillPack is an independent tool not affiliated with Google LLC.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

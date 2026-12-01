@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BillPack — Invoice &amp; Receipt ZIP Downloader for Gmail™</title>
+  <meta name="description" content="Bulk download Gmail™ invoice and receipt attachments into an organized ZIP archive in 1 click. 100% local in your browser, zero OAuth, no cloud upload.">
+  <link rel="icon" type="image/png" href="./icon-128.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./icon-128.png" alt="BillPack logo" width="32" height="32">
+        <span>BillPack</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms &amp; Refunds</a>
+        <a href="./support.html">Support</a>
+        <a class="nav-cta" href="#pricing">Get BillPack</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">100% Local Browser Extension · Zero OAuth · No Cloud Upload</div>
+          <h1>Bulk download Gmail™ invoices &amp; receipts into a clean ZIP in 1 click.</h1>
+          <p class="hero-lead">
+            Stop opening dozens of emails one by one at month-end. BillPack runs directly inside Chrome beside your Gmail™ inbox to find invoices across 13 languages, filter out signature clutter, and export an accountant-ready ZIP archive.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">View Plans &amp; Get Started</a>
+            <a class="btn btn-secondary" href="#how-it-works">See How It Works</a>
+          </div>
+          <div class="trust-row">
+            <span><i class="trust-dot"></i> Free forever (25 emails/mo)</span>
+            <span><i class="trust-dot"></i> No third-party account required</span>
+            <span><i class="trust-dot"></i> Your emails never leave Chrome</span>
+          </div>
+        </div>
+
+        <!-- Product UI Preview -->
+        <div class="preview-card" aria-label="BillPack Chrome side panel preview">
+          <div class="preview-topbar">
+            <div class="preview-brand">
+              <img src="./icon-128.png" alt="" width="24" height="24">
+              <span>BillPack</span>
+            </div>
+            <span class="preview-badge">100% Local</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-pills">
+              <span class="preview-pill is-active">Last Month</span>
+              <span class="preview-pill">Last Quarter</span>
+              <span class="preview-pill">This Year</span>
+              <span class="preview-pill">All Time</span>
+            </div>
+            <div class="preview-query">has:attachment (invoice OR receipt OR 請求書 OR Rechnung OR 發票)</div>
+            <div class="preview-list">
+              <div class="preview-item">
+                <div class="preview-item-left">
+                  <span class="preview-check">✓</span>
+                  <div>
+                    <div class="preview-filename">2026-11-28_AWS_Invoice_88412.pdf</div>
+                    <div class="preview-meta">Amazon Web Services · 142 KB</div>
+                  </div>
+                </div>
+                <span class="preview-tag">PDF</span>
+              </div>
+              <div class="preview-item">
+                <div class="preview-item-left">
+                  <span class="preview-check">✓</span>
+                  <div>
+                    <div class="preview-filename">2026-11-21_Stripe_Receipt.pdf</div>
+                    <div class="preview-meta">Stripe Billing · 86 KB</div>
+                  </div>
+                </div>
+                <span class="preview-tag">PDF</span>
+              </div>
+              <div class="preview-item">
+                <div class="preview-item-left">
+                  <span class="preview-check">✓</span>
+                  <div>
+                    <div class="preview-filename">2026-11-15_Figma_Receipt.html</div>
+                    <div class="preview-meta">No-attachment HTML receipt · Vector PDF ready</div>
+                  </div>
+                </div>
+                <span class="preview-tag">HTML</span>
+              </div>
+              <div class="preview-item">
+                <div class="preview-item-left">
+                  <span class="preview-check">✓</span>
+                  <div>
+                    <div class="preview-filename">Expense_Index.csv</div>
+                    <div class="preview-meta">Excel UTF-8 BOM summary · Pro</div>
+                  </div>
+                </div>
+                <span class="preview-tag">CSV</span>
+              </div>
+            </div>
+            <div class="preview-footer-btn">Download ZIP (4 files · 0 KB uploaded)</div>
+            <div class="preview-skipped">Auto-skipped 3 signature logos &amp; 1 .ics calendar invite</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Built for freelancers, founders, and bookkeepers</h2>
+          <p>Everything you need to close monthly bookkeeping and tax prep in minutes instead of hours.</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="feature-icon">01</div>
+            <h3>1-Click 13-Language Search</h3>
+            <p>Instantly search invoices and receipts across English, Japanese, Korean, German, French, Spanish, Italian, Dutch, Polish, Portuguese, and Chinese—plus custom keywords and Gmail™ operators.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">02</div>
+            <h3>Smart Clutter Filtering</h3>
+            <p>Automatically skips calendar invites (.ics) and tiny social/signature logos while letting you filter by PDF, XML, OFD, JPG, or PNG and restore any skipped file before packing.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">03</div>
+            <h3>Clean, Collision-Proof Filenames</h3>
+            <p>Adds date prefixes (<code>YYYY-MM-DD_filename</code>), preserves original email timestamps inside the ZIP archive, and normalizes Unicode (including Korean NFD/NFC) cleanly.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">04</div>
+            <h3>Attachment-Free SaaS Receipts</h3>
+            <p>Save inline HTML receipts from online services as clean standalone HTML files or export watermark-free vector PDFs via Chrome's native print view.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">05</div>
+            <h3>Excel-Ready Expense_Index.csv (Pro)</h3>
+            <p>Automatically bundles a UTF-8 BOM spreadsheet (zero garbled characters in Windows Excel) with date, vendor, subject, filename, parsed currency/amount, and invoice number.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">06</div>
+            <h3>Power Archiving &amp; Dedup (Pro)</h3>
+            <p>Cross-page scanning up to 50 pages, SHA-256 duplicate removal, custom folder templates (including Japan Dencho-ho <code>YYYYMMDD_Vendor_Amount</code>), raw <code>.eml</code> archiving, and auto-split ZIPs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>How BillPack works in 3 steps</h2>
+          <p>No OAuth consent screens, no mailbox syncing, and no external storage.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Open Gmail™ &amp; Click BillPack</h3>
+            <p>Open the BillPack Chrome Side Panel right alongside your active Gmail™ inbox.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Pick a Range &amp; Scan Locally</h3>
+            <p>Choose Last Month, Last Quarter, This Year, or custom keywords—or select specific emails—and click Scan.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Review &amp; Download ZIP</h3>
+            <p>Uncheck anything you do not need, then download a neatly named ZIP archive directly to your computer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Architecture -->
+    <section class="section">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <h2>Privacy-first by architecture, not just by promise</h2>
+            <p>
+              Financial emails and vendor invoices do not belong on a third-party server. BillPack processes every search, attachment download, SHA-256 hash, CSV table, and ZIP archive strictly inside your local browser memory.
+            </p>
+          </div>
+          <ul class="privacy-points">
+            <li>Zero OAuth mailbox permissions</li>
+            <li>Zero email or attachment uploads to any server</li>
+            <li>Zero analytics, ads, or browser history tracking</li>
+            <li>Local-only storage (never synced via chrome.storage.sync)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Simple, transparent pricing</h2>
+          <p>Start free forever with zero watermarks. Upgrade only when you need unlimited cross-page archiving and accounting automation.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <span class="price-badge">Free Forever</span>
+              <h3>Free</h3>
+              <div class="price-amount">$0</div>
+              <p class="price-sub">No credit card or sign-in required. Resets on the 1st of each month.</p>
+              <ul class="price-features">
+                <li>Up to 25 emails / month (25 per batch)</li>
+                <li>Failed or canceled runs never deduct quota</li>
+                <li>13-language quick search &amp; custom filters</li>
+                <li>PDF, XML, OFD, JPG, PNG &amp; HTML receipt</li>
+                <li>Zero watermarks, 100% local ZIP</li>
+              </ul>
+            </div>
+            <a class="btn btn-secondary btn-full" href="./support.html#install">Install Free Extension</a>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <span class="price-badge pro">Tax Season</span>
+              <h3>30-Day Tax Pass</h3>
+              <div class="price-amount">$6.99</div>
+              <p class="price-sub">One-time payment. No auto-renewal. Full Pro access for 30 days.</p>
+              <ul class="price-features">
+                <li>Unlimited emails &amp; cross-page scanning</li>
+                <li>Excel-ready Expense_Index.csv</li>
+                <li>Custom folder &amp; naming templates</li>
+                <li>SHA-256 duplicate removal</li>
+                <li>Raw .eml archiving &amp; auto-split ZIPs</li>
+              </ul>
+            </div>
+            <a id="cta-pass30" class="btn btn-secondary btn-full" href="./support.html#pro-checkout">Get 30-Day Pass</a>
+          </div>
+
+          <div class="price-card featured">
+            <div>
+              <span class="price-badge">Best Value · Save 28%</span>
+              <h3>Pro Annual</h3>
+              <div class="price-amount">$19.99 <small>/ yr</small></div>
+              <p class="price-sub">$1.67/month equivalent. Cancel anytime with 1 click.</p>
+              <ul class="price-features">
+                <li>Everything in 30-Day Tax Pass</li>
+                <li>Unlimited monthly &amp; quarterly closes</li>
+                <li>Saved search presets &amp; sender blacklist</li>
+                <li>Japan Dencho-ho naming preset</li>
+                <li>All v1.x updates included</li>
+              </ul>
+            </div>
+            <a id="cta-annual" class="btn btn-primary btn-full" href="./support.html#pro-checkout">Get Pro Annual</a>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <span class="price-badge pro">&lt; 2 yrs of Annual</span>
+              <h3>Pro Lifetime</h3>
+              <div class="price-amount">$39</div>
+              <p class="price-sub">Pay once, unlock Pro permanently. No recurring subscription.</p>
+              <ul class="price-features">
+                <li>Every Pro feature unlocked permanently</li>
+                <li>Unlimited cross-page scanning &amp; CSV</li>
+                <li>Saved presets, blacklist &amp; dedup</li>
+                <li>All future v1.x updates included</li>
+                <li>Instant License Key via email</li>
+              </ul>
+            </div>
+            <a id="cta-lifetime" class="btn btn-secondary btn-full" href="./support.html#pro-checkout">Get Pro Lifetime</a>
+          </div>
+        </div>
+        <p class="pricing-footnote">
+          Secure checkout, VAT/sales tax handling, and instant License Key delivery are processed by <strong>Polar.sh</strong> as our Merchant of Record. Covered by our <a href="./terms.html#refunds">14-day refund policy</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does BillPack ever upload or read my emails on a remote server?</summary>
+            <p>No. BillPack operates strictly inside your Chrome browser using your active Gmail™ tab. Email content, attachments, invoice amounts, and generated ZIP files stay 100% on your local device. The only optional external call is validating your anonymous Pro License Key with Polar.sh if you choose to upgrade.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I activate Pro after purchasing?</summary>
+            <p>Immediately after checkout through Polar.sh, you receive a License Key by email and on the order confirmation screen. Open BillPack in Chrome, switch to the <strong>Settings</strong> tab, paste your key, and click <strong>Activate</strong>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if a download fails or I cancel mid-way on the Free plan?</summary>
+            <p>Your monthly Free quota (25 emails/month) is only deducted when a packaging run finishes cleanly. Canceled or failed runs never consume quota, and your quota automatically resets on the 1st of every month.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is your refund policy?</summary>
+            <p>We offer a straightforward 14-day refund guarantee on all paid plans if BillPack does not fit your workflow. Simply email <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a> with your order receipt or license key. See our <a href="./terms.html#refunds">Terms &amp; Refund Policy</a> for full details.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="./index.html">
+          <img src="./icon-128.png" alt="BillPack logo" width="28" height="28">
+          <span>BillPack</span>
+        </a>
+        <div class="footer-links">
+          <a href="./index.html#pricing">Pricing</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; Refund Policy</a>
+          <a href="./support.html">Support</a>
+          <a href="mailto:randallfelixfw@gmail.com">randallfelixfw@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 BillPack. All rights reserved.</div>
+        <div>Gmail™ and Google Chrome™ are trademarks of Google LLC. BillPack is an independent browser extension and is not affiliated with, endorsed by, or sponsored by Google LLC.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
